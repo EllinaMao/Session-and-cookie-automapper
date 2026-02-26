@@ -1,0 +1,18 @@
+﻿@model IEnumerable<ArticleViewModel>
+@{
+    ViewData["Title"] = "Новости";
+}
+
+<div class="container mt-4">
+    @foreach (var article in Model)
+    {
+        <div class="article-card shadow-sm">
+            <h2 class="mb-3">@article.Title</h2>
+            <div class="mb-2">
+                <span class="author-name">@article.AuthorName</span>
+                <span class="publish-date"> • @article.PublishedDate</span>
+            </div>
+            <p class="article-content">@article.Content</p>
+        </div>
+    }
+</div>

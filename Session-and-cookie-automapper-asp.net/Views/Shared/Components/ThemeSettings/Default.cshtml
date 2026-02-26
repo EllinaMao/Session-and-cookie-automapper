@@ -1,0 +1,12 @@
+﻿@model string
+
+<div class="theme-selector-wrapper">
+	<form asp-controller="Home" asp-action="SaveSettings" method="post" class="d-flex align-items-center">
+		<label class="me-2 mb-0" style="font-size: 0.9rem;">Тема:</label>
+		<select name="theme" onchange="this.form.submit()" class="form-select form-select-sm" style="width: auto;">
+			<option value="light" selected="@(Model == "light")">Светлая</option>
+			<option value="dark" selected="@(Model == "dark")">Тёмная</option>
+			<option value="sepia" selected="@(Model == "sepia")">Сепия</option>
+		</select>
+	</form>
+</div>
